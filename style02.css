@@ -1,0 +1,191 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/* img{
+    width: 100%;
+    height: 100%;
+} */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0eff2;
+    padding-top: 30px;
+}
+.wrapper {
+    padding: 5px;
+    background-color: #dddce3;
+    width: 400px;
+    height: 90vh;
+    border-radius: 30px;
+
+}
+
+.wrapper .center-box {
+    padding: 5px 10px;
+
+}
+
+.wrapper .center-box .center-top {
+    background-color: #a5a9f0;
+    border: 1px solid #a5a9f0;
+    width: 100%;
+    height: 15vh;
+    border-radius: 30px 30px 0 0;
+    padding: 15px;
+    display: flex;;
+    justify-content: space-between;
+}
+
+.wrapper .center-box .center-middle {
+    background: linear-gradient(180deg, #a5a9f0 0%, #a5a9f0 43%, #f9f8fd 43%, #f9f8fd 100%);
+    width: 100%;
+    height: 42vh;
+}
+
+.wrapper .center-box .center-buttom {
+    position: relative;
+    top: -2rem;
+    background-color: #ffffff;
+    border: 1px solid #ffffff;
+    width: 100%;
+    height: 34.5vh;
+    border-radius: 30px;
+    box-shadow:
+        -5px -5px 10px rgba(0, 0, 0, 0.05),
+        5px -5px 10px rgba(0, 0, 0, 0.05);
+}
+.wrapper .center-box .center-top .top-middle .top-title {
+    font-family: "Inter", "Segoe UI", "Roboto", "Helvetica Neue", sans-serif;
+    font-size: 20px;
+    color: #36175e;
+    font-weight: 600;
+    padding-left: 2rem;
+}
+.wrapper .center-box .center-top .top-right .plus-svg{
+    gap: 7px;
+    display: flex;
+}
+.wrapper .center-box .center-middle .top-middle{
+    padding-bottom: 40px;
+    width: 100%;
+    color: #f0eff2;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 580;
+    height: 4.8vh;
+}.wrapper .center-box .center-middle .middle-middle{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    height: 28.8vh;
+}
+.wrapper .center-box .center-middle .middle-middle .circle-01{
+    background-color: rgba(255, 255, 255, 0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 50%;
+    width: 190px;
+    height: 190px;
+}
+.wrapper .center-box .center-middle .middle-middle .circle-01 .circle-02{
+    background-color: rgba(255, 255, 255, 0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 50%;
+    width: 165px;
+    height: 165px;
+}
+.wrapper .center-box .center-middle .middle-middle .circle-01 .circle-02 .circle-03{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle,#8f94f3 0%, #afb2ec 100%);
+  box-shadow: 0 0 20px rgba(125, 144, 233, 0.5);
+    border-radius: 50%;
+    border: 12px solid white;
+    width: 135px;
+    height: 135px;
+    
+}
+.wrapper .center-box .center-middle .buttom-middle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 3.8vh;
+    padding-bottom: 30px;
+    color: #e05c5c;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+.wrapper .center-box .center-buttom .top-buttom{
+    padding: 15px 15px 5px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "Inter", "Segoe UI", "Roboto", "Helvetica Neue", sans-serif;
+    color: #36175e;
+}
+.wrapper .center-box .center-buttom .middle-buttom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.wrapper .center-box .center-buttom .buttom-buttom .top-buttom-buttom{
+    padding-left: 15px;
+    font-family: "Inter", "Segoe UI", "Roboto", "Helvetica Neue", sans-serif;
+    color: #36175e;
+    
+}
+.wrapper .center-box .center-buttom .buttom-buttom .buttom-buttom-buttom{
+    display: flex;
+    height: 15vh;
+    border-radius: 20px;
+    margin: 5px 15px 5px 15px;
+    background-color: #f6f5f8;
+}
+.wrapper .center-box .center-buttom .buttom-buttom .buttom-buttom-buttom .left-buttom-buttom-buttom{
+    padding: 15px;
+    width: 49.5%;
+    color: #848286;
+    font-family: "Inter", "Segoe UI", "Roboto", "Helvetica Neue", sans-serif;
+}
+.wrapper .center-box .center-buttom .buttom-buttom .buttom-buttom-buttom .middle-buttom-buttom-buttom{
+    margin-top: 17px;
+    background-color: #b9b7c5;
+    border: 1px solid #b9b7c5;
+    height: 60%;
+    border-radius: 10px;
+    width: 0;
+}
+.wrapper .center-box .center-buttom .buttom-buttom .buttom-buttom-buttom .right-buttom-buttom-buttom{
+    padding: 15px;
+    width: 49.5%;
+    color: #848286;
+    font-family: "Inter", "Segoe UI", "Roboto", "Helvetica Neue", sans-serif;
+}
+.wrapper .center-box .center-buttom .buttom-buttom .buttom-buttom-buttom .left-buttom-buttom-buttom .clock-Active{
+    color: #36175e;
+    font-size: 25px;
+    font-weight: 500;
+}
+.wrapper .center-box .center-buttom .buttom-buttom .buttom-buttom-buttom .right-buttom-buttom-buttom .clock-Break{
+    color: #36175e;
+    font-size: 25px;
+    font-weight: 500;
+}
